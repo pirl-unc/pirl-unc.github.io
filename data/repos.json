@@ -1,12 +1,52 @@
 [
   {
     "org": "pirl-unc",
+    "name": "tcrsift",
+    "description": "",
+    "url": "https://github.com/pirl-unc/tcrsift",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "presto",
+    "description": "All of T-cell:pMHC prediction in one model",
+    "url": "https://github.com/pirl-unc/presto",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "hitlist",
     "description": "Curated mass spectrometry evidence for MHC ligand data from IEDB and CEDAR",
     "url": "https://github.com/pirl-unc/hitlist",
     "language": "Python",
     "stars": 3,
-    "pushed_at": "2026-12-03",
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "oncoref",
+    "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
+    "url": "https://github.com/pirl-unc/oncoref",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "tsamerge",
+    "description": "Merge, deduplicate, QC-flag, WT-annotate, and export tumor-specific antigen (TSA) predictions across pipelines",
+    "url": "https://github.com/pirl-unc/tsamerge",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-04",
     "topics": []
   },
   {
@@ -16,7 +56,7 @@
     "url": "https://github.com/openvax/varcode",
     "language": "Python",
     "stars": 88,
-    "pushed_at": "2026-12-03",
+    "pushed_at": "2026-12-04",
     "topics": []
   },
   {
@@ -26,6 +66,111 @@
     "url": "https://github.com/openvax/topiary",
     "language": "Python",
     "stars": 31,
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "mhcflurry",
+    "description": "Peptide-MHC I binding affinity prediction",
+    "url": "https://github.com/openvax/mhcflurry",
+    "language": "Python",
+    "stars": 284,
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "vaxrank",
+    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
+    "url": "https://github.com/openvax/vaxrank",
+    "language": "Python",
+    "stars": 69,
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "weirdo",
+    "description": "Metrics of immunological foreignness for candidate T-cell epitopes",
+    "url": "https://github.com/pirl-unc/weirdo",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-03",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "TCRpMHCdataset",
+    "description": "Python Class for Handling Many-to-Many Nature of TCR::pMHC Data",
+    "url": "https://github.com/pirl-unc/TCRpMHCdataset",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2026-12-03",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "pirlygenes",
+    "description": "Gene sets used for cancer immunotherapy expression analysis",
+    "url": "https://github.com/pirl-unc/pirlygenes",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2026-12-03",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "vmwhere",
+    "description": "exploring microsatellites in the human genome",
+    "url": "https://github.com/pirl-unc/vmwhere",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-03",
+    "topics": [
+      "ewing-sarcoma",
+      "long-read-sequencing",
+      "microsatellites",
+      "tandem-repeats"
+    ]
+  },
+  {
+    "org": "pirl-unc",
+    "name": "tsarina",
+    "description": "Tumor Specific Antigen discovery: personalized cancer immunotherapy targets from curated shared antigen data",
+    "url": "https://github.com/pirl-unc/tsarina",
+    "language": "Python",
+    "stars": 4,
+    "pushed_at": "2026-12-03",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "trufflepig",
+    "description": "Step-by-step RNA tumor analysis driven by pirlygenes gene sets — subsumes pirlygenes.analyze as many composable sub-commands with serializable intermediate state.",
+    "url": "https://github.com/pirl-unc/trufflepig",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-03",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "pirl-unc.github.io",
+    "description": "pirl.unc.edu",
+    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-03",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "mhctools",
+    "description": "Python interface to running command-line and web-based MHC binding predictors",
+    "url": "https://github.com/openvax/mhctools",
+    "language": "Python",
+    "stars": 112,
     "pushed_at": "2026-12-03",
     "topics": []
   },
@@ -41,62 +186,12 @@
   },
   {
     "org": "openvax",
-    "name": "vaxrank",
-    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
-    "url": "https://github.com/openvax/vaxrank",
-    "language": "Python",
-    "stars": 69,
-    "pushed_at": "2026-12-03",
-    "topics": []
-  },
-  {
-    "org": "openvax",
     "name": "orfdata",
     "description": "Reference open reading frames and experimental translation evidence on PyEnsembl transcripts",
     "url": "https://github.com/openvax/orfdata",
     "language": "Python",
     "stars": 1,
     "pushed_at": "2026-12-03",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "presto",
-    "description": "All of T-cell:pMHC prediction in one model",
-    "url": "https://github.com/pirl-unc/presto",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2026-12-02",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "tsarina",
-    "description": "Tumor Specific Antigen discovery: personalized cancer immunotherapy targets from curated shared antigen data",
-    "url": "https://github.com/pirl-unc/tsarina",
-    "language": "Python",
-    "stars": 4,
-    "pushed_at": "2026-12-02",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "oncoref",
-    "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
-    "url": "https://github.com/pirl-unc/oncoref",
-    "language": "Python",
-    "stars": 3,
-    "pushed_at": "2026-12-02",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "pirl-unc.github.io",
-    "description": "pirl.unc.edu",
-    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-02",
     "topics": []
   },
   {
@@ -116,36 +211,6 @@
     "url": "https://github.com/pirl-unc/mhcseqs",
     "language": "Python",
     "stars": 2,
-    "pushed_at": "2026-11-30",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "tcrsift",
-    "description": "",
-    "url": "https://github.com/pirl-unc/tcrsift",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-11-30",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "pirlygenes",
-    "description": "Gene sets used for cancer immunotherapy expression analysis",
-    "url": "https://github.com/pirl-unc/pirlygenes",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2026-11-30",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "trufflepig",
-    "description": "Step-by-step RNA tumor analysis driven by pirlygenes gene sets — subsumes pirlygenes.analyze as many composable sub-commands with serializable intermediate state.",
-    "url": "https://github.com/pirl-unc/trufflepig",
-    "language": "Python",
-    "stars": 0,
     "pushed_at": "2026-11-30",
     "topics": []
   },
@@ -191,31 +256,11 @@
   },
   {
     "org": "openvax",
-    "name": "mhctools",
-    "description": "Python interface to running command-line and web-based MHC binding predictors",
-    "url": "https://github.com/openvax/mhctools",
-    "language": "Python",
-    "stars": 112,
-    "pushed_at": "2026-11-30",
-    "topics": []
-  },
-  {
-    "org": "openvax",
     "name": "typechecks",
     "description": "Type checking helpers for Python",
     "url": "https://github.com/openvax/typechecks",
     "language": "Python",
     "stars": 0,
-    "pushed_at": "2026-11-30",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "mhcflurry",
-    "description": "Peptide-MHC I binding affinity prediction",
-    "url": "https://github.com/openvax/mhcflurry",
-    "language": "Python",
-    "stars": 284,
     "pushed_at": "2026-11-30",
     "topics": []
   },
@@ -257,16 +302,6 @@
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-11-30",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "weirdo",
-    "description": "Metrics of immunological foreignness for candidate T-cell epitopes",
-    "url": "https://github.com/pirl-unc/weirdo",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-11-29",
     "topics": []
   },
   {
@@ -355,21 +390,6 @@
     "stars": 0,
     "pushed_at": "2026-11-22",
     "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "vmwhere",
-    "description": "exploring microsatellites in the human genome",
-    "url": "https://github.com/pirl-unc/vmwhere",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-11-19",
-    "topics": [
-      "ewing-sarcoma",
-      "long-read-sequencing",
-      "microsatellites",
-      "tandem-repeats"
-    ]
   },
   {
     "org": "openvax",
@@ -553,16 +573,6 @@
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-03-28",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "TCRpMHCdataset",
-    "description": "Python Class for Handling Many-to-Many Nature of TCR::pMHC Data",
-    "url": "https://github.com/pirl-unc/TCRpMHCdataset",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2026-01-12",
     "topics": []
   },
   {
