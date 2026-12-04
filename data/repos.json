@@ -1,6 +1,36 @@
 [
   {
     "org": "pirl-unc",
+    "name": "mhcgnomes",
+    "description": "Parsing MHC nomenclature in the wild",
+    "url": "https://github.com/pirl-unc/mhcgnomes",
+    "language": "Python",
+    "stars": 21,
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "mhcseqs",
+    "description": "MHC sequences",
+    "url": "https://github.com/pirl-unc/mhcseqs",
+    "language": "Python",
+    "stars": 2,
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "python-project-template",
+    "description": "Template of a basic Python project",
+    "url": "https://github.com/pirl-unc/python-project-template",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "tcrsift",
     "description": "",
     "url": "https://github.com/pirl-unc/tcrsift",
@@ -41,6 +71,16 @@
   },
   {
     "org": "pirl-unc",
+    "name": "pirl-unc.github.io",
+    "description": "pirl.unc.edu",
+    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "tsamerge",
     "description": "Merge, deduplicate, QC-flag, WT-annotate, and export tumor-specific antigen (TSA) predictions across pipelines",
     "url": "https://github.com/pirl-unc/tsamerge",
@@ -56,6 +96,16 @@
     "url": "https://github.com/openvax/varcode",
     "language": "Python",
     "stars": 88,
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "mhctools",
+    "description": "Python interface to running command-line and web-based MHC binding predictors",
+    "url": "https://github.com/openvax/mhctools",
+    "language": "Python",
+    "stars": 112,
     "pushed_at": "2026-12-04",
     "topics": []
   },
@@ -81,11 +131,31 @@
   },
   {
     "org": "openvax",
+    "name": "isovar",
+    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
+    "url": "https://github.com/openvax/isovar",
+    "language": "Python",
+    "stars": 27,
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "openvax",
     "name": "vaxrank",
     "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
     "url": "https://github.com/openvax/vaxrank",
     "language": "Python",
     "stars": 69,
+    "pushed_at": "2026-12-04",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "orfdata",
+    "description": "Reference open reading frames and experimental translation evidence on PyEnsembl transcripts",
+    "url": "https://github.com/openvax/orfdata",
+    "language": "Python",
+    "stars": 1,
     "pushed_at": "2026-12-04",
     "topics": []
   },
@@ -152,66 +222,6 @@
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-12-03",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "pirl-unc.github.io",
-    "description": "pirl.unc.edu",
-    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-03",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "mhctools",
-    "description": "Python interface to running command-line and web-based MHC binding predictors",
-    "url": "https://github.com/openvax/mhctools",
-    "language": "Python",
-    "stars": 112,
-    "pushed_at": "2026-12-03",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "isovar",
-    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
-    "url": "https://github.com/openvax/isovar",
-    "language": "Python",
-    "stars": 27,
-    "pushed_at": "2026-12-03",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "orfdata",
-    "description": "Reference open reading frames and experimental translation evidence on PyEnsembl transcripts",
-    "url": "https://github.com/openvax/orfdata",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2026-12-03",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "mhcgnomes",
-    "description": "Parsing MHC nomenclature in the wild",
-    "url": "https://github.com/pirl-unc/mhcgnomes",
-    "language": "Python",
-    "stars": 21,
-    "pushed_at": "2026-11-30",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "mhcseqs",
-    "description": "MHC sequences",
-    "url": "https://github.com/pirl-unc/mhcseqs",
-    "language": "Python",
-    "stars": 2,
-    "pushed_at": "2026-11-30",
     "topics": []
   },
   {
@@ -813,16 +823,6 @@
     "language": "Python",
     "stars": 1,
     "pushed_at": "2024-04-09",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "python-project-template",
-    "description": "Template of a basic Python project",
-    "url": "https://github.com/pirl-unc/python-project-template",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2024-03-29",
     "topics": []
   },
   {
