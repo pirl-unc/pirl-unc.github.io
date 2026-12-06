@@ -1,12 +1,122 @@
 [
   {
     "org": "pirl-unc",
+    "name": "Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
+    "description": "Code and data for \"Landscape and Selection of Vaccine Epitopes in SARS-CoV-2\"",
+    "url": "https://github.com/pirl-unc/Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
+    "language": "Jupyter Notebook",
+    "stars": 2,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "mhcgnomes",
+    "description": "Parsing MHC nomenclature in the wild",
+    "url": "https://github.com/pirl-unc/mhcgnomes",
+    "language": "Python",
+    "stars": 21,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "mhcseqs",
     "description": "MHC sequences",
     "url": "https://github.com/pirl-unc/mhcseqs",
     "language": "Python",
     "stars": 2,
-    "pushed_at": "2026-12-05",
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "weirdo",
+    "description": "Metrics of immunological foreignness for candidate T-cell epitopes",
+    "url": "https://github.com/pirl-unc/weirdo",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "immproper",
+    "description": "T-cell epitope predictor",
+    "url": "https://github.com/pirl-unc/immproper",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "yolotrim",
+    "description": "Heuristic read trimming for PacBio IsoSeq data",
+    "url": "https://github.com/pirl-unc/yolotrim",
+    "language": "Rust",
+    "stars": 0,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "golfy",
+    "description": "Heuristic solver for pooled peptide experiment design",
+    "url": "https://github.com/pirl-unc/golfy",
+    "language": "Jupyter Notebook",
+    "stars": 0,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "variform",
+    "description": "Variant isoform detection for large mutations in long-read RNA sequencing",
+    "url": "https://github.com/pirl-unc/variform",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "tcrsift",
+    "description": "",
+    "url": "https://github.com/pirl-unc/tcrsift",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "pirlygenes",
+    "description": "Gene sets used for cancer immunotherapy expression analysis",
+    "url": "https://github.com/pirl-unc/pirlygenes",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "presto",
+    "description": "All of T-cell:pMHC prediction in one model",
+    "url": "https://github.com/pirl-unc/presto",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "tsarina",
+    "description": "Tumor Specific Antigen discovery: personalized cancer immunotherapy targets from curated shared antigen data",
+    "url": "https://github.com/pirl-unc/tsarina",
+    "language": "Python",
+    "stars": 4,
+    "pushed_at": "2026-12-06",
     "topics": []
   },
   {
@@ -16,8 +126,45 @@
     "url": "https://github.com/pirl-unc/hitlist",
     "language": "Python",
     "stars": 3,
-    "pushed_at": "2026-12-05",
+    "pushed_at": "2026-12-06",
     "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "trufflepig",
+    "description": "Step-by-step RNA tumor analysis driven by pirlygenes gene sets — subsumes pirlygenes.analyze as many composable sub-commands with serializable intermediate state.",
+    "url": "https://github.com/pirl-unc/trufflepig",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "runplz",
+    "description": "Tiny Modal-shaped job harness",
+    "url": "https://github.com/pirl-unc/runplz",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "io-resistance-genie",
+    "description": "[WIP / experiment] Living literature review of resistance to immune checkpoint inhibitors",
+    "url": "https://github.com/pirl-unc/io-resistance-genie",
+    "language": "Python",
+    "stars": 2,
+    "pushed_at": "2026-12-06",
+    "topics": [
+      "anti-pd1",
+      "experiment",
+      "immunotherapy",
+      "literature-review",
+      "living-review",
+      "wip"
+    ]
   },
   {
     "org": "pirl-unc",
@@ -26,7 +173,7 @@
     "url": "https://github.com/pirl-unc/oncoref",
     "language": "Python",
     "stars": 3,
-    "pushed_at": "2026-12-05",
+    "pushed_at": "2026-12-06",
     "topics": []
   },
   {
@@ -36,7 +183,7 @@
     "url": "https://github.com/pirl-unc/pirl-unc.github.io",
     "language": "Python",
     "stars": 0,
-    "pushed_at": "2026-12-05",
+    "pushed_at": "2026-12-06",
     "topics": []
   },
   {
@@ -46,7 +193,67 @@
     "url": "https://github.com/pirl-unc/tsamerge",
     "language": "Python",
     "stars": 0,
-    "pushed_at": "2026-12-05",
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "pepdata",
+    "description": "Python interface to amino acid properties and IEDB",
+    "url": "https://github.com/openvax/pepdata",
+    "language": "Python",
+    "stars": 58,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "varcode",
+    "description": "Library for manipulating genomic variants and predicting their effects",
+    "url": "https://github.com/openvax/varcode",
+    "language": "Python",
+    "stars": 88,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "mhcflurry",
+    "description": "Peptide-MHC I binding affinity prediction",
+    "url": "https://github.com/openvax/mhcflurry",
+    "language": "Python",
+    "stars": 284,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "varlens",
+    "description": "commandline manipulation of genomic variants and NGS reads",
+    "url": "https://github.com/openvax/varlens",
+    "language": "Python",
+    "stars": 21,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "isovar",
+    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
+    "url": "https://github.com/openvax/isovar",
+    "language": "Python",
+    "stars": 27,
+    "pushed_at": "2026-12-06",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "vaxrank",
+    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
+    "url": "https://github.com/openvax/vaxrank",
+    "language": "Python",
+    "stars": 69,
+    "pushed_at": "2026-12-06",
     "topics": []
   },
   {
@@ -71,31 +278,11 @@
   },
   {
     "org": "openvax",
-    "name": "varcode",
-    "description": "Library for manipulating genomic variants and predicting their effects",
-    "url": "https://github.com/openvax/varcode",
-    "language": "Python",
-    "stars": 88,
-    "pushed_at": "2026-12-05",
-    "topics": []
-  },
-  {
-    "org": "openvax",
     "name": "gtfparse",
     "description": "Parsing tools for GTF (gene transfer format) files",
     "url": "https://github.com/openvax/gtfparse",
     "language": "Python",
     "stars": 130,
-    "pushed_at": "2026-12-05",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "vaxrank",
-    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
-    "url": "https://github.com/openvax/vaxrank",
-    "language": "Python",
-    "stars": 69,
     "pushed_at": "2026-12-05",
     "topics": []
   },
@@ -121,39 +308,9 @@
   },
   {
     "org": "pirl-unc",
-    "name": "mhcgnomes",
-    "description": "Parsing MHC nomenclature in the wild",
-    "url": "https://github.com/pirl-unc/mhcgnomes",
-    "language": "Python",
-    "stars": 21,
-    "pushed_at": "2026-12-04",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
     "name": "python-project-template",
     "description": "Template of a basic Python project",
     "url": "https://github.com/pirl-unc/python-project-template",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2026-12-04",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "tcrsift",
-    "description": "",
-    "url": "https://github.com/pirl-unc/tcrsift",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-04",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "presto",
-    "description": "All of T-cell:pMHC prediction in one model",
-    "url": "https://github.com/pirl-unc/presto",
     "language": "Python",
     "stars": 1,
     "pushed_at": "2026-12-04",
@@ -181,26 +338,6 @@
   },
   {
     "org": "openvax",
-    "name": "mhcflurry",
-    "description": "Peptide-MHC I binding affinity prediction",
-    "url": "https://github.com/openvax/mhcflurry",
-    "language": "Python",
-    "stars": 284,
-    "pushed_at": "2026-12-04",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "isovar",
-    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
-    "url": "https://github.com/openvax/isovar",
-    "language": "Python",
-    "stars": 27,
-    "pushed_at": "2026-12-04",
-    "topics": []
-  },
-  {
-    "org": "openvax",
     "name": "orfdata",
     "description": "Reference open reading frames and experimental translation evidence on PyEnsembl transcripts",
     "url": "https://github.com/openvax/orfdata",
@@ -211,29 +348,9 @@
   },
   {
     "org": "pirl-unc",
-    "name": "weirdo",
-    "description": "Metrics of immunological foreignness for candidate T-cell epitopes",
-    "url": "https://github.com/pirl-unc/weirdo",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-03",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
     "name": "TCRpMHCdataset",
     "description": "Python Class for Handling Many-to-Many Nature of TCR::pMHC Data",
     "url": "https://github.com/pirl-unc/TCRpMHCdataset",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2026-12-03",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "pirlygenes",
-    "description": "Gene sets used for cancer immunotherapy expression analysis",
-    "url": "https://github.com/pirl-unc/pirlygenes",
     "language": "Python",
     "stars": 1,
     "pushed_at": "2026-12-03",
@@ -255,62 +372,12 @@
     ]
   },
   {
-    "org": "pirl-unc",
-    "name": "tsarina",
-    "description": "Tumor Specific Antigen discovery: personalized cancer immunotherapy targets from curated shared antigen data",
-    "url": "https://github.com/pirl-unc/tsarina",
-    "language": "Python",
-    "stars": 4,
-    "pushed_at": "2026-12-03",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "trufflepig",
-    "description": "Step-by-step RNA tumor analysis driven by pirlygenes gene sets — subsumes pirlygenes.analyze as many composable sub-commands with serializable intermediate state.",
-    "url": "https://github.com/pirl-unc/trufflepig",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-03",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "runplz",
-    "description": "Tiny Modal-shaped job harness",
-    "url": "https://github.com/pirl-unc/runplz",
-    "language": "Python",
-    "stars": 3,
-    "pushed_at": "2026-11-30",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "pepdata",
-    "description": "Python interface to amino acid properties and IEDB",
-    "url": "https://github.com/openvax/pepdata",
-    "language": "Python",
-    "stars": 58,
-    "pushed_at": "2026-11-30",
-    "topics": []
-  },
-  {
     "org": "openvax",
     "name": "typechecks",
     "description": "Type checking helpers for Python",
     "url": "https://github.com/openvax/typechecks",
     "language": "Python",
     "stars": 0,
-    "pushed_at": "2026-11-30",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "varlens",
-    "description": "commandline manipulation of genomic variants and NGS reads",
-    "url": "https://github.com/openvax/varlens",
-    "language": "Python",
-    "stars": 21,
     "pushed_at": "2026-11-30",
     "topics": []
   },
@@ -353,43 +420,6 @@
     "stars": 0,
     "pushed_at": "2026-11-23",
     "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
-    "description": "Code and data for \"Landscape and Selection of Vaccine Epitopes in SARS-CoV-2\"",
-    "url": "https://github.com/pirl-unc/Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
-    "language": "Jupyter Notebook",
-    "stars": 2,
-    "pushed_at": "2026-11-22",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "golfy",
-    "description": "Heuristic solver for pooled peptide experiment design",
-    "url": "https://github.com/pirl-unc/golfy",
-    "language": "Jupyter Notebook",
-    "stars": 0,
-    "pushed_at": "2026-11-22",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "io-resistance-genie",
-    "description": "[WIP / experiment] Living literature review of resistance to immune checkpoint inhibitors",
-    "url": "https://github.com/pirl-unc/io-resistance-genie",
-    "language": "Python",
-    "stars": 2,
-    "pushed_at": "2026-11-22",
-    "topics": [
-      "anti-pd1",
-      "experiment",
-      "immunotherapy",
-      "literature-review",
-      "living-review",
-      "wip"
-    ]
   },
   {
     "org": "openvax",
@@ -777,16 +807,6 @@
   },
   {
     "org": "pirl-unc",
-    "name": "yolotrim",
-    "description": "Heuristic read trimming for PacBio IsoSeq data",
-    "url": "https://github.com/pirl-unc/yolotrim",
-    "language": "Rust",
-    "stars": 0,
-    "pushed_at": "2024-10-07",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
     "name": "PostRNASeqAlign",
     "description": "",
     "url": "https://github.com/pirl-unc/PostRNASeqAlign",
@@ -813,16 +833,6 @@
     "language": "Dockerfile",
     "stars": 0,
     "pushed_at": "2024-06-13",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "variform",
-    "description": "Variant isoform detection for large mutations in long-read RNA sequencing",
-    "url": "https://github.com/pirl-unc/variform",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2024-04-09",
     "topics": []
   },
   {
@@ -1193,16 +1203,6 @@
     "language": "Jupyter Notebook",
     "stars": 0,
     "pushed_at": "2022-11-19",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "immproper",
-    "description": "T-cell epitope predictor",
-    "url": "https://github.com/pirl-unc/immproper",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2022-11-16",
     "topics": []
   },
   {
