@@ -1,6 +1,56 @@
 [
   {
     "org": "pirl-unc",
+    "name": "tcrsift",
+    "description": "",
+    "url": "https://github.com/pirl-unc/tcrsift",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-07",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "presto",
+    "description": "All of T-cell:pMHC prediction in one model",
+    "url": "https://github.com/pirl-unc/presto",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2026-12-07",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "hitlist",
+    "description": "Curated mass spectrometry evidence for MHC ligand data from IEDB and CEDAR",
+    "url": "https://github.com/pirl-unc/hitlist",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-07",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "trufflepig",
+    "description": "Step-by-step RNA tumor analysis driven by pirlygenes gene sets — subsumes pirlygenes.analyze as many composable sub-commands with serializable intermediate state.",
+    "url": "https://github.com/pirl-unc/trufflepig",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-07",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "oncoref",
+    "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
+    "url": "https://github.com/pirl-unc/oncoref",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-07",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
     "description": "Code and data for \"Landscape and Selection of Vaccine Epitopes in SARS-CoV-2\"",
     "url": "https://github.com/pirl-unc/Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
@@ -81,29 +131,9 @@
   },
   {
     "org": "pirl-unc",
-    "name": "tcrsift",
-    "description": "",
-    "url": "https://github.com/pirl-unc/tcrsift",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-06",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
     "name": "pirlygenes",
     "description": "Gene sets used for cancer immunotherapy expression analysis",
     "url": "https://github.com/pirl-unc/pirlygenes",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2026-12-06",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "presto",
-    "description": "All of T-cell:pMHC prediction in one model",
-    "url": "https://github.com/pirl-unc/presto",
     "language": "Python",
     "stars": 1,
     "pushed_at": "2026-12-06",
@@ -116,26 +146,6 @@
     "url": "https://github.com/pirl-unc/tsarina",
     "language": "Python",
     "stars": 4,
-    "pushed_at": "2026-12-06",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "hitlist",
-    "description": "Curated mass spectrometry evidence for MHC ligand data from IEDB and CEDAR",
-    "url": "https://github.com/pirl-unc/hitlist",
-    "language": "Python",
-    "stars": 3,
-    "pushed_at": "2026-12-06",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "trufflepig",
-    "description": "Step-by-step RNA tumor analysis driven by pirlygenes gene sets — subsumes pirlygenes.analyze as many composable sub-commands with serializable intermediate state.",
-    "url": "https://github.com/pirl-unc/trufflepig",
-    "language": "Python",
-    "stars": 0,
     "pushed_at": "2026-12-06",
     "topics": []
   },
@@ -165,16 +175,6 @@
       "living-review",
       "wip"
     ]
-  },
-  {
-    "org": "pirl-unc",
-    "name": "oncoref",
-    "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
-    "url": "https://github.com/pirl-unc/oncoref",
-    "language": "Python",
-    "stars": 3,
-    "pushed_at": "2026-12-06",
-    "topics": []
   },
   {
     "org": "pirl-unc",
