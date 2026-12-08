@@ -1,6 +1,36 @@
 [
   {
     "org": "pirl-unc",
+    "name": "hitlist",
+    "description": "Curated mass spectrometry evidence for MHC ligand data from IEDB and CEDAR",
+    "url": "https://github.com/pirl-unc/hitlist",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-08",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "oncoref",
+    "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
+    "url": "https://github.com/pirl-unc/oncoref",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-08",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "tsamerge",
+    "description": "Merge, deduplicate, QC-flag, WT-annotate, and export tumor-specific antigen (TSA) predictions across pipelines",
+    "url": "https://github.com/pirl-unc/tsamerge",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-08",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "tcrsift",
     "description": "",
     "url": "https://github.com/pirl-unc/tcrsift",
@@ -21,16 +51,6 @@
   },
   {
     "org": "pirl-unc",
-    "name": "hitlist",
-    "description": "Curated mass spectrometry evidence for MHC ligand data from IEDB and CEDAR",
-    "url": "https://github.com/pirl-unc/hitlist",
-    "language": "Python",
-    "stars": 3,
-    "pushed_at": "2026-12-07",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
     "name": "trufflepig",
     "description": "Step-by-step RNA tumor analysis driven by pirlygenes gene sets — subsumes pirlygenes.analyze as many composable sub-commands with serializable intermediate state.",
     "url": "https://github.com/pirl-unc/trufflepig",
@@ -41,11 +61,31 @@
   },
   {
     "org": "pirl-unc",
-    "name": "oncoref",
-    "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
-    "url": "https://github.com/pirl-unc/oncoref",
+    "name": "pirl-unc.github.io",
+    "description": "pirl.unc.edu",
+    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
     "language": "Python",
-    "stars": 3,
+    "stars": 0,
+    "pushed_at": "2026-12-07",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "isovar",
+    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
+    "url": "https://github.com/openvax/isovar",
+    "language": "Python",
+    "stars": 27,
+    "pushed_at": "2026-12-07",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "vaxrank",
+    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
+    "url": "https://github.com/openvax/vaxrank",
+    "language": "Python",
+    "stars": 69,
     "pushed_at": "2026-12-07",
     "topics": []
   },
@@ -177,26 +217,6 @@
     ]
   },
   {
-    "org": "pirl-unc",
-    "name": "pirl-unc.github.io",
-    "description": "pirl.unc.edu",
-    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-06",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "tsamerge",
-    "description": "Merge, deduplicate, QC-flag, WT-annotate, and export tumor-specific antigen (TSA) predictions across pipelines",
-    "url": "https://github.com/pirl-unc/tsamerge",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-06",
-    "topics": []
-  },
-  {
     "org": "openvax",
     "name": "pepdata",
     "description": "Python interface to amino acid properties and IEDB",
@@ -233,26 +253,6 @@
     "url": "https://github.com/openvax/varlens",
     "language": "Python",
     "stars": 21,
-    "pushed_at": "2026-12-06",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "isovar",
-    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
-    "url": "https://github.com/openvax/isovar",
-    "language": "Python",
-    "stars": 27,
-    "pushed_at": "2026-12-06",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "vaxrank",
-    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
-    "url": "https://github.com/openvax/vaxrank",
-    "language": "Python",
-    "stars": 69,
     "pushed_at": "2026-12-06",
     "topics": []
   },
