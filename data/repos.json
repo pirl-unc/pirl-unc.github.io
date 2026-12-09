@@ -1,12 +1,22 @@
 [
   {
     "org": "pirl-unc",
+    "name": "mhcgnomes",
+    "description": "Parsing MHC nomenclature in the wild",
+    "url": "https://github.com/pirl-unc/mhcgnomes",
+    "language": "Python",
+    "stars": 21,
+    "pushed_at": "2026-12-09",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "hitlist",
     "description": "Curated mass spectrometry evidence for MHC ligand data from IEDB and CEDAR",
     "url": "https://github.com/pirl-unc/hitlist",
     "language": "Python",
     "stars": 3,
-    "pushed_at": "2026-12-08",
+    "pushed_at": "2026-12-09",
     "topics": []
   },
   {
@@ -16,7 +26,87 @@
     "url": "https://github.com/pirl-unc/oncoref",
     "language": "Python",
     "stars": 3,
-    "pushed_at": "2026-12-08",
+    "pushed_at": "2026-12-09",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "pyensembl",
+    "description": "Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl ",
+    "url": "https://github.com/openvax/pyensembl",
+    "language": "Python",
+    "stars": 410,
+    "pushed_at": "2026-12-09",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "varcode",
+    "description": "Library for manipulating genomic variants and predicting their effects",
+    "url": "https://github.com/openvax/varcode",
+    "language": "Python",
+    "stars": 88,
+    "pushed_at": "2026-12-09",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "mhctools",
+    "description": "Python interface to running command-line and web-based MHC binding predictors",
+    "url": "https://github.com/openvax/mhctools",
+    "language": "Python",
+    "stars": 113,
+    "pushed_at": "2026-12-09",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "topiary",
+    "description": "Predict mutated T-cell epitopes from sequencing data",
+    "url": "https://github.com/openvax/topiary",
+    "language": "Python",
+    "stars": 31,
+    "pushed_at": "2026-12-09",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "mhcflurry",
+    "description": "Peptide-MHC I binding affinity prediction",
+    "url": "https://github.com/openvax/mhcflurry",
+    "language": "Python",
+    "stars": 284,
+    "pushed_at": "2026-12-09",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "gtfparse",
+    "description": "Parsing tools for GTF (gene transfer format) files",
+    "url": "https://github.com/openvax/gtfparse",
+    "language": "Python",
+    "stars": 130,
+    "pushed_at": "2026-12-09",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "isovar",
+    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
+    "url": "https://github.com/openvax/isovar",
+    "language": "Python",
+    "stars": 27,
+    "pushed_at": "2026-12-09",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "vaxrank",
+    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
+    "url": "https://github.com/openvax/vaxrank",
+    "language": "Python",
+    "stars": 69,
+    "pushed_at": "2026-12-09",
     "topics": []
   },
   {
@@ -36,46 +126,6 @@
     "url": "https://github.com/pirl-unc/tsamerge",
     "language": "Python",
     "stars": 0,
-    "pushed_at": "2026-12-08",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "pyensembl",
-    "description": "Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl ",
-    "url": "https://github.com/openvax/pyensembl",
-    "language": "Python",
-    "stars": 410,
-    "pushed_at": "2026-12-08",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "varcode",
-    "description": "Library for manipulating genomic variants and predicting their effects",
-    "url": "https://github.com/openvax/varcode",
-    "language": "Python",
-    "stars": 88,
-    "pushed_at": "2026-12-08",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "topiary",
-    "description": "Predict mutated T-cell epitopes from sequencing data",
-    "url": "https://github.com/openvax/topiary",
-    "language": "Python",
-    "stars": 31,
-    "pushed_at": "2026-12-08",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "vaxrank",
-    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
-    "url": "https://github.com/openvax/vaxrank",
-    "language": "Python",
-    "stars": 69,
     "pushed_at": "2026-12-08",
     "topics": []
   },
@@ -110,32 +160,12 @@
     "topics": []
   },
   {
-    "org": "openvax",
-    "name": "isovar",
-    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
-    "url": "https://github.com/openvax/isovar",
-    "language": "Python",
-    "stars": 27,
-    "pushed_at": "2026-12-07",
-    "topics": []
-  },
-  {
     "org": "pirl-unc",
     "name": "Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
     "description": "Code and data for \"Landscape and Selection of Vaccine Epitopes in SARS-CoV-2\"",
     "url": "https://github.com/pirl-unc/Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
     "language": "Jupyter Notebook",
     "stars": 2,
-    "pushed_at": "2026-12-06",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "mhcgnomes",
-    "description": "Parsing MHC nomenclature in the wild",
-    "url": "https://github.com/pirl-unc/mhcgnomes",
-    "language": "Python",
-    "stars": 21,
     "pushed_at": "2026-12-06",
     "topics": []
   },
@@ -258,16 +288,6 @@
   },
   {
     "org": "openvax",
-    "name": "mhcflurry",
-    "description": "Peptide-MHC I binding affinity prediction",
-    "url": "https://github.com/openvax/mhcflurry",
-    "language": "Python",
-    "stars": 284,
-    "pushed_at": "2026-12-06",
-    "topics": []
-  },
-  {
-    "org": "openvax",
     "name": "varlens",
     "description": "commandline manipulation of genomic variants and NGS reads",
     "url": "https://github.com/openvax/varlens",
@@ -288,29 +308,9 @@
   },
   {
     "org": "openvax",
-    "name": "gtfparse",
-    "description": "Parsing tools for GTF (gene transfer format) files",
-    "url": "https://github.com/openvax/gtfparse",
-    "language": "Python",
-    "stars": 130,
-    "pushed_at": "2026-12-05",
-    "topics": []
-  },
-  {
-    "org": "openvax",
     "name": "serializable",
     "description": "Base class with serialization methods for user-defined Python objects",
     "url": "https://github.com/openvax/serializable",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-05",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "sercol",
-    "description": "Serializable collection class with filtering and grouping methods",
-    "url": "https://github.com/openvax/sercol",
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-12-05",
@@ -323,16 +323,6 @@
     "url": "https://github.com/pirl-unc/python-project-template",
     "language": "Python",
     "stars": 1,
-    "pushed_at": "2026-12-04",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "mhctools",
-    "description": "Python interface to running command-line and web-based MHC binding predictors",
-    "url": "https://github.com/openvax/mhctools",
-    "language": "Python",
-    "stars": 112,
     "pushed_at": "2026-12-04",
     "topics": []
   },
