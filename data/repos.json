@@ -1,6 +1,26 @@
 [
   {
     "org": "pirl-unc",
+    "name": "mhcseqs",
+    "description": "MHC sequences",
+    "url": "https://github.com/pirl-unc/mhcseqs",
+    "language": "Python",
+    "stars": 2,
+    "pushed_at": "2026-12-17",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "pirlygenes",
+    "description": "Gene sets used for cancer immunotherapy expression analysis",
+    "url": "https://github.com/pirl-unc/pirlygenes",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2026-12-17",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "presto",
     "description": "All of T-cell:pMHC prediction in one model",
     "url": "https://github.com/pirl-unc/presto",
@@ -41,6 +61,16 @@
   },
   {
     "org": "pirl-unc",
+    "name": "runplz",
+    "description": "Tiny Modal-shaped job harness",
+    "url": "https://github.com/pirl-unc/runplz",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-17",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "oncoref",
     "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
     "url": "https://github.com/pirl-unc/oncoref",
@@ -61,6 +91,16 @@
   },
   {
     "org": "openvax",
+    "name": "pyensembl",
+    "description": "Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl ",
+    "url": "https://github.com/openvax/pyensembl",
+    "language": "Python",
+    "stars": 410,
+    "pushed_at": "2026-12-17",
+    "topics": []
+  },
+  {
+    "org": "openvax",
     "name": "varcode",
     "description": "Library for manipulating genomic variants and predicting their effects",
     "url": "https://github.com/openvax/varcode",
@@ -76,6 +116,16 @@
     "url": "https://github.com/openvax/topiary",
     "language": "Python",
     "stars": 31,
+    "pushed_at": "2026-12-17",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "mhcflurry",
+    "description": "Peptide-MHC I binding affinity prediction",
+    "url": "https://github.com/openvax/mhcflurry",
+    "language": "Python",
+    "stars": 284,
     "pushed_at": "2026-12-17",
     "topics": []
   },
@@ -130,13 +180,13 @@
     "topics": []
   },
   {
-    "org": "pirl-unc",
-    "name": "mhcseqs",
-    "description": "MHC sequences",
-    "url": "https://github.com/pirl-unc/mhcseqs",
+    "org": "openvax",
+    "name": "magnetar",
+    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
+    "url": "https://github.com/openvax/magnetar",
     "language": "Python",
-    "stars": 2,
-    "pushed_at": "2026-12-16",
+    "stars": 0,
+    "pushed_at": "2026-12-17",
     "topics": []
   },
   {
@@ -156,26 +206,6 @@
     "url": "https://github.com/pirl-unc/tcrsift",
     "language": "Python",
     "stars": 0,
-    "pushed_at": "2026-12-16",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "pirlygenes",
-    "description": "Gene sets used for cancer immunotherapy expression analysis",
-    "url": "https://github.com/pirl-unc/pirlygenes",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2026-12-16",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "runplz",
-    "description": "Tiny Modal-shaped job harness",
-    "url": "https://github.com/pirl-unc/runplz",
-    "language": "Python",
-    "stars": 3,
     "pushed_at": "2026-12-16",
     "topics": []
   },
@@ -211,31 +241,11 @@
   },
   {
     "org": "openvax",
-    "name": "pyensembl",
-    "description": "Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl ",
-    "url": "https://github.com/openvax/pyensembl",
-    "language": "Python",
-    "stars": 410,
-    "pushed_at": "2026-12-16",
-    "topics": []
-  },
-  {
-    "org": "openvax",
     "name": "mhctools",
     "description": "Python interface to running command-line and web-based MHC binding predictors",
     "url": "https://github.com/openvax/mhctools",
     "language": "Python",
     "stars": 113,
-    "pushed_at": "2026-12-16",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "mhcflurry",
-    "description": "Peptide-MHC I binding affinity prediction",
-    "url": "https://github.com/openvax/mhcflurry",
-    "language": "Python",
-    "stars": 284,
     "pushed_at": "2026-12-16",
     "topics": []
   },
