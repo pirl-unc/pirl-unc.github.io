@@ -40,6 +40,26 @@
     "topics": []
   },
   {
+    "org": "pirl-unc",
+    "name": "oncoref",
+    "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
+    "url": "https://github.com/pirl-unc/oncoref",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-18",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "pirl-unc.github.io",
+    "description": "pirl.unc.edu",
+    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-18",
+    "topics": []
+  },
+  {
     "org": "openvax",
     "name": "varcode",
     "description": "Library for manipulating genomic variants and predicting their effects",
@@ -110,6 +130,16 @@
     "topics": []
   },
   {
+    "org": "openvax",
+    "name": "magnetar",
+    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
+    "url": "https://github.com/openvax/magnetar",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-18",
+    "topics": []
+  },
+  {
     "org": "pirl-unc",
     "name": "mhcseqs",
     "description": "MHC sequences",
@@ -134,26 +164,6 @@
     "name": "trufflepig",
     "description": "Step-by-step RNA tumor analysis driven by pirlygenes gene sets — subsumes pirlygenes.analyze as many composable sub-commands with serializable intermediate state.",
     "url": "https://github.com/pirl-unc/trufflepig",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-17",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "oncoref",
-    "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
-    "url": "https://github.com/pirl-unc/oncoref",
-    "language": "Python",
-    "stars": 3,
-    "pushed_at": "2026-12-17",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "pirl-unc.github.io",
-    "description": "pirl.unc.edu",
-    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-12-17",
@@ -186,16 +196,6 @@
     "url": "https://github.com/openvax/orfdata",
     "language": "Python",
     "stars": 1,
-    "pushed_at": "2026-12-17",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "magnetar",
-    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
-    "url": "https://github.com/openvax/magnetar",
-    "language": "Python",
-    "stars": 0,
     "pushed_at": "2026-12-17",
     "topics": []
   },
