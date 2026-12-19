@@ -31,6 +31,16 @@
   },
   {
     "org": "pirl-unc",
+    "name": "pirl-unc.github.io",
+    "description": "pirl.unc.edu",
+    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-19",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "meta-agent",
     "description": "Agent for designing and supervising agent architecture",
     "url": "https://github.com/pirl-unc/meta-agent",
@@ -144,16 +154,6 @@
     "name": "trufflepig",
     "description": "Step-by-step RNA tumor analysis driven by pirlygenes gene sets — subsumes pirlygenes.analyze as many composable sub-commands with serializable intermediate state.",
     "url": "https://github.com/pirl-unc/trufflepig",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-18",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "pirl-unc.github.io",
-    "description": "pirl.unc.edu",
-    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-12-18",
