@@ -1,11 +1,61 @@
 [
   {
     "org": "pirl-unc",
+    "name": "Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
+    "description": "Code and data for \"Landscape and Selection of Vaccine Epitopes in SARS-CoV-2\"",
+    "url": "https://github.com/pirl-unc/Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
+    "language": "Jupyter Notebook",
+    "stars": 2,
+    "pushed_at": "2026-12-22",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "mhcseqs",
     "description": "MHC sequences",
     "url": "https://github.com/pirl-unc/mhcseqs",
     "language": "Python",
     "stars": 2,
+    "pushed_at": "2026-12-22",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "hitlist",
+    "description": "Curated mass spectrometry evidence for MHC ligand data from IEDB and CEDAR",
+    "url": "https://github.com/pirl-unc/hitlist",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-22",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "runplz",
+    "description": "Tiny Modal-shaped job harness",
+    "url": "https://github.com/pirl-unc/runplz",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-22",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "pirl-unc.github.io",
+    "description": "pirl.unc.edu",
+    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-22",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "tsamerge",
+    "description": "Merge, deduplicate, QC-flag, WT-annotate, and export tumor-specific antigen (TSA) predictions across pipelines",
+    "url": "https://github.com/pirl-unc/tsamerge",
+    "language": "Python",
+    "stars": 0,
     "pushed_at": "2026-12-22",
     "topics": []
   },
@@ -31,11 +81,31 @@
   },
   {
     "org": "openvax",
+    "name": "topiary",
+    "description": "Predict mutated T-cell epitopes from sequencing data",
+    "url": "https://github.com/openvax/topiary",
+    "language": "Python",
+    "stars": 31,
+    "pushed_at": "2026-12-22",
+    "topics": []
+  },
+  {
+    "org": "openvax",
     "name": "isovar",
     "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
     "url": "https://github.com/openvax/isovar",
     "language": "Python",
     "stars": 27,
+    "pushed_at": "2026-12-22",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "vaxrank",
+    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
+    "url": "https://github.com/openvax/vaxrank",
+    "language": "Python",
+    "stars": 70,
     "pushed_at": "2026-12-22",
     "topics": []
   },
@@ -50,23 +120,13 @@
     "topics": []
   },
   {
-    "org": "pirl-unc",
-    "name": "hitlist",
-    "description": "Curated mass spectrometry evidence for MHC ligand data from IEDB and CEDAR",
-    "url": "https://github.com/pirl-unc/hitlist",
+    "org": "openvax",
+    "name": "magnetar",
+    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
+    "url": "https://github.com/openvax/magnetar",
     "language": "Python",
-    "stars": 3,
-    "pushed_at": "2026-12-21",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "runplz",
-    "description": "Tiny Modal-shaped job harness",
-    "url": "https://github.com/pirl-unc/runplz",
-    "language": "Python",
-    "stars": 3,
-    "pushed_at": "2026-12-21",
+    "stars": 0,
+    "pushed_at": "2026-12-22",
     "topics": []
   },
   {
@@ -81,29 +141,9 @@
   },
   {
     "org": "pirl-unc",
-    "name": "pirl-unc.github.io",
-    "description": "pirl.unc.edu",
-    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-21",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
     "name": "meta-agent",
     "description": "Agent for designing and supervising agent architecture",
     "url": "https://github.com/pirl-unc/meta-agent",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-21",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "tsamerge",
-    "description": "Merge, deduplicate, QC-flag, WT-annotate, and export tumor-specific antigen (TSA) predictions across pipelines",
-    "url": "https://github.com/pirl-unc/tsamerge",
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-12-21",
@@ -116,36 +156,6 @@
     "url": "https://github.com/openvax/mhctools",
     "language": "Python",
     "stars": 113,
-    "pushed_at": "2026-12-21",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "topiary",
-    "description": "Predict mutated T-cell epitopes from sequencing data",
-    "url": "https://github.com/openvax/topiary",
-    "language": "Python",
-    "stars": 31,
-    "pushed_at": "2026-12-21",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "vaxrank",
-    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
-    "url": "https://github.com/openvax/vaxrank",
-    "language": "Python",
-    "stars": 70,
-    "pushed_at": "2026-12-21",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "magnetar",
-    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
-    "url": "https://github.com/openvax/magnetar",
-    "language": "Python",
-    "stars": 0,
     "pushed_at": "2026-12-21",
     "topics": []
   },
@@ -404,16 +414,6 @@
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-12-09",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
-    "description": "Code and data for \"Landscape and Selection of Vaccine Epitopes in SARS-CoV-2\"",
-    "url": "https://github.com/pirl-unc/Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
-    "language": "Jupyter Notebook",
-    "stars": 2,
-    "pushed_at": "2026-12-06",
     "topics": []
   },
   {
