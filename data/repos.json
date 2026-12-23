@@ -31,6 +31,16 @@
   },
   {
     "org": "pirl-unc",
+    "name": "pirl-unc.github.io",
+    "description": "pirl.unc.edu",
+    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-23",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "tsamerge",
     "description": "Merge, deduplicate, QC-flag, WT-annotate, and export tumor-specific antigen (TSA) predictions across pipelines",
     "url": "https://github.com/pirl-unc/tsamerge",
@@ -71,6 +81,16 @@
   },
   {
     "org": "openvax",
+    "name": "openvax",
+    "description": "Modern OpenVax end-to-end neoantigen input pipeline (minibwa, SVs, germline, chimeric RNA, fusions, MHC LOH/ASE, piscem/oarfish) feeding Vaxrank via runplz or local CPU.",
+    "url": "https://github.com/openvax/openvax",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-23",
+    "topics": []
+  },
+  {
+    "org": "openvax",
     "name": "magnetar",
     "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
     "url": "https://github.com/openvax/magnetar",
@@ -94,16 +114,6 @@
     "name": "tcrsift",
     "description": "",
     "url": "https://github.com/pirl-unc/tcrsift",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-22",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "pirl-unc.github.io",
-    "description": "pirl.unc.edu",
-    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-12-22",
@@ -146,16 +156,6 @@
     "url": "https://github.com/openvax/mhc2flurry",
     "language": "Jupyter Notebook",
     "stars": 1,
-    "pushed_at": "2026-12-22",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "openvax",
-    "description": "Modern OpenVax end-to-end neoantigen input pipeline (minibwa, SVs, germline, chimeric RNA, fusions, MHC LOH/ASE, piscem/oarfish) feeding Vaxrank via runplz or local CPU.",
-    "url": "https://github.com/openvax/openvax",
-    "language": "Python",
-    "stars": 0,
     "pushed_at": "2026-12-22",
     "topics": []
   },
