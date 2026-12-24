@@ -41,6 +41,16 @@
   },
   {
     "org": "pirl-unc",
+    "name": "pirl-unc.github.io",
+    "description": "pirl.unc.edu",
+    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-24",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "tsarun",
     "description": "Meta-orchestrator and upstream pipeline catalog for short-read, long-read, and hybrid cancer genomics and tumor-specific antigen (TSA) workflows feeding tsamerge",
     "url": "https://github.com/pirl-unc/tsarun",
@@ -116,16 +126,6 @@
     "url": "https://github.com/pirl-unc/Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
     "language": "Jupyter Notebook",
     "stars": 2,
-    "pushed_at": "2026-12-23",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "pirl-unc.github.io",
-    "description": "pirl.unc.edu",
-    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
-    "language": "Python",
-    "stars": 0,
     "pushed_at": "2026-12-23",
     "topics": []
   },
