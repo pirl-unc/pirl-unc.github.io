@@ -11,6 +11,16 @@
   },
   {
     "org": "pirl-unc",
+    "name": "oncoref",
+    "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
+    "url": "https://github.com/pirl-unc/oncoref",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-25",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "pirl-unc.github.io",
     "description": "pirl.unc.edu",
     "url": "https://github.com/pirl-unc/pirl-unc.github.io",
@@ -61,6 +71,16 @@
   },
   {
     "org": "openvax",
+    "name": "gtfparse",
+    "description": "Parsing tools for GTF (gene transfer format) files",
+    "url": "https://github.com/openvax/gtfparse",
+    "language": "Python",
+    "stars": 130,
+    "pushed_at": "2026-12-25",
+    "topics": []
+  },
+  {
+    "org": "openvax",
     "name": "isovar",
     "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
     "url": "https://github.com/openvax/isovar",
@@ -76,6 +96,16 @@
     "url": "https://github.com/openvax/vaxrank",
     "language": "Python",
     "stars": 70,
+    "pushed_at": "2026-12-25",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "orfdata",
+    "description": "Reference open reading frames and experimental translation evidence on PyEnsembl transcripts",
+    "url": "https://github.com/openvax/orfdata",
+    "language": "Python",
+    "stars": 1,
     "pushed_at": "2026-12-25",
     "topics": []
   },
@@ -104,16 +134,6 @@
     "name": "runplz",
     "description": "Tiny Modal-shaped job harness",
     "url": "https://github.com/pirl-unc/runplz",
-    "language": "Python",
-    "stars": 3,
-    "pushed_at": "2026-12-24",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "oncoref",
-    "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
-    "url": "https://github.com/pirl-unc/oncoref",
     "language": "Python",
     "stars": 3,
     "pushed_at": "2026-12-24",
@@ -195,16 +215,6 @@
     "description": "MHC class II binding predictor, under development",
     "url": "https://github.com/openvax/mhc2flurry",
     "language": "Jupyter Notebook",
-    "stars": 1,
-    "pushed_at": "2026-12-22",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "orfdata",
-    "description": "Reference open reading frames and experimental translation evidence on PyEnsembl transcripts",
-    "url": "https://github.com/openvax/orfdata",
-    "language": "Python",
     "stars": 1,
     "pushed_at": "2026-12-22",
     "topics": []
@@ -306,16 +316,6 @@
     "url": "https://github.com/openvax/pepdata",
     "language": "Python",
     "stars": 58,
-    "pushed_at": "2026-12-16",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "gtfparse",
-    "description": "Parsing tools for GTF (gene transfer format) files",
-    "url": "https://github.com/openvax/gtfparse",
-    "language": "Python",
-    "stars": 130,
     "pushed_at": "2026-12-16",
     "topics": []
   },
