@@ -51,6 +51,16 @@
   },
   {
     "org": "openvax",
+    "name": "mhctools",
+    "description": "Python interface to running command-line and web-based MHC binding predictors",
+    "url": "https://github.com/openvax/mhctools",
+    "language": "Python",
+    "stars": 113,
+    "pushed_at": "2026-12-26",
+    "topics": []
+  },
+  {
+    "org": "openvax",
     "name": "topiary",
     "description": "Predict mutated T-cell epitopes from sequencing data",
     "url": "https://github.com/openvax/topiary",
@@ -106,16 +116,6 @@
     "url": "https://github.com/pirl-unc/oncoref",
     "language": "Python",
     "stars": 3,
-    "pushed_at": "2026-12-25",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "mhctools",
-    "description": "Python interface to running command-line and web-based MHC binding predictors",
-    "url": "https://github.com/openvax/mhctools",
-    "language": "Python",
-    "stars": 113,
     "pushed_at": "2026-12-25",
     "topics": []
   },
