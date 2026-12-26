@@ -20,6 +20,26 @@
     "topics": []
   },
   {
+    "org": "pirl-unc",
+    "name": "pirl-unc.github.io",
+    "description": "pirl.unc.edu",
+    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-26",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "pyensembl",
+    "description": "Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl ",
+    "url": "https://github.com/openvax/pyensembl",
+    "language": "Python",
+    "stars": 411,
+    "pushed_at": "2026-12-26",
+    "topics": []
+  },
+  {
     "org": "openvax",
     "name": "varcode",
     "description": "Library for manipulating genomic variants and predicting their effects",
@@ -51,11 +71,31 @@
   },
   {
     "org": "openvax",
+    "name": "isovar",
+    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
+    "url": "https://github.com/openvax/isovar",
+    "language": "Python",
+    "stars": 27,
+    "pushed_at": "2026-12-26",
+    "topics": []
+  },
+  {
+    "org": "openvax",
     "name": "vaxrank",
     "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
     "url": "https://github.com/openvax/vaxrank",
     "language": "Python",
     "stars": 70,
+    "pushed_at": "2026-12-26",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "magnetar",
+    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
+    "url": "https://github.com/openvax/magnetar",
+    "language": "Python",
+    "stars": 0,
     "pushed_at": "2026-12-26",
     "topics": []
   },
@@ -66,26 +106,6 @@
     "url": "https://github.com/pirl-unc/oncoref",
     "language": "Python",
     "stars": 3,
-    "pushed_at": "2026-12-25",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "pirl-unc.github.io",
-    "description": "pirl.unc.edu",
-    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-25",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "pyensembl",
-    "description": "Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl ",
-    "url": "https://github.com/openvax/pyensembl",
-    "language": "Python",
-    "stars": 411,
     "pushed_at": "2026-12-25",
     "topics": []
   },
@@ -101,31 +121,11 @@
   },
   {
     "org": "openvax",
-    "name": "isovar",
-    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
-    "url": "https://github.com/openvax/isovar",
-    "language": "Python",
-    "stars": 27,
-    "pushed_at": "2026-12-25",
-    "topics": []
-  },
-  {
-    "org": "openvax",
     "name": "orfdata",
     "description": "Reference open reading frames and experimental translation evidence on PyEnsembl transcripts",
     "url": "https://github.com/openvax/orfdata",
     "language": "Python",
     "stars": 1,
-    "pushed_at": "2026-12-25",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "magnetar",
-    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
-    "url": "https://github.com/openvax/magnetar",
-    "language": "Python",
-    "stars": 0,
     "pushed_at": "2026-12-25",
     "topics": []
   },
