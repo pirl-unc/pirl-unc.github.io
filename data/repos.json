@@ -1,31 +1,141 @@
 [
   {
     "org": "pirl-unc",
-    "name": "mhcseqs",
-    "description": "MHC sequences",
-    "url": "https://github.com/pirl-unc/mhcseqs",
-    "language": "Python",
-    "stars": 2,
-    "pushed_at": "2026-12-27",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
     "name": "presto",
     "description": "All of T-cell:pMHC prediction in one model",
     "url": "https://github.com/pirl-unc/presto",
     "language": "Python",
     "stars": 1,
-    "pushed_at": "2026-12-27",
+    "pushed_at": "2026-12-28",
     "topics": []
   },
   {
     "org": "pirl-unc",
     "name": "hitlist",
-    "description": "Curated mass spectrometry evidence for MHC ligand data from IEDB and CEDAR",
+    "description": "Curated, harmonized, ML-training-ready dataset spanning antigen processing, MHC binding and stability, immunopeptidomics, paired perturbations, and T-cell/NK/TCR recognition",
     "url": "https://github.com/pirl-unc/hitlist",
     "language": "Python",
     "stars": 3,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "runplz",
+    "description": "Tiny Modal-shaped job harness",
+    "url": "https://github.com/pirl-unc/runplz",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "tsamerge",
+    "description": "Merge, deduplicate, QC-flag, WT-annotate, and export tumor-specific antigen (TSA) predictions across pipelines",
+    "url": "https://github.com/pirl-unc/tsamerge",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "pyensembl",
+    "description": "Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl ",
+    "url": "https://github.com/openvax/pyensembl",
+    "language": "Python",
+    "stars": 411,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "datacache",
+    "description": "Helpers for transparently downloading datasets",
+    "url": "https://github.com/openvax/datacache",
+    "language": "Python",
+    "stars": 6,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "varcode",
+    "description": "Library for manipulating genomic variants and predicting their effects",
+    "url": "https://github.com/openvax/varcode",
+    "language": "Python",
+    "stars": 88,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "mhctools",
+    "description": "Python interface to running command-line and web-based MHC binding predictors",
+    "url": "https://github.com/openvax/mhctools",
+    "language": "Python",
+    "stars": 113,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "topiary",
+    "description": "Predict mutated T-cell epitopes from sequencing data",
+    "url": "https://github.com/openvax/topiary",
+    "language": "Python",
+    "stars": 32,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "isovar",
+    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
+    "url": "https://github.com/openvax/isovar",
+    "language": "Python",
+    "stars": 27,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "vaxrank",
+    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
+    "url": "https://github.com/openvax/vaxrank",
+    "language": "Python",
+    "stars": 70,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "orfdata",
+    "description": "Reference open reading frames and experimental translation evidence on PyEnsembl transcripts",
+    "url": "https://github.com/openvax/orfdata",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "magnetar",
+    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
+    "url": "https://github.com/openvax/magnetar",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "mhcseqs",
+    "description": "MHC sequences",
+    "url": "https://github.com/pirl-unc/mhcseqs",
+    "language": "Python",
+    "stars": 2,
     "pushed_at": "2026-12-27",
     "topics": []
   },
@@ -41,89 +151,9 @@
   },
   {
     "org": "openvax",
-    "name": "pyensembl",
-    "description": "Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl ",
-    "url": "https://github.com/openvax/pyensembl",
-    "language": "Python",
-    "stars": 411,
-    "pushed_at": "2026-12-27",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "varcode",
-    "description": "Library for manipulating genomic variants and predicting their effects",
-    "url": "https://github.com/openvax/varcode",
-    "language": "Python",
-    "stars": 88,
-    "pushed_at": "2026-12-27",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "mhctools",
-    "description": "Python interface to running command-line and web-based MHC binding predictors",
-    "url": "https://github.com/openvax/mhctools",
-    "language": "Python",
-    "stars": 113,
-    "pushed_at": "2026-12-27",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "topiary",
-    "description": "Predict mutated T-cell epitopes from sequencing data",
-    "url": "https://github.com/openvax/topiary",
-    "language": "Python",
-    "stars": 32,
-    "pushed_at": "2026-12-27",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "isovar",
-    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
-    "url": "https://github.com/openvax/isovar",
-    "language": "Python",
-    "stars": 27,
-    "pushed_at": "2026-12-27",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "vaxrank",
-    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
-    "url": "https://github.com/openvax/vaxrank",
-    "language": "Python",
-    "stars": 70,
-    "pushed_at": "2026-12-27",
-    "topics": []
-  },
-  {
-    "org": "openvax",
     "name": "serializable",
     "description": "Base class with serialization methods for user-defined Python objects",
     "url": "https://github.com/openvax/serializable",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-27",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "orfdata",
-    "description": "Reference open reading frames and experimental translation evidence on PyEnsembl transcripts",
-    "url": "https://github.com/openvax/orfdata",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2026-12-27",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "magnetar",
-    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
-    "url": "https://github.com/openvax/magnetar",
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-12-27",
@@ -161,16 +191,6 @@
   },
   {
     "org": "pirl-unc",
-    "name": "runplz",
-    "description": "Tiny Modal-shaped job harness",
-    "url": "https://github.com/pirl-unc/runplz",
-    "language": "Python",
-    "stars": 3,
-    "pushed_at": "2026-12-24",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
     "name": "tsarun",
     "description": "Meta-orchestrator and upstream pipeline catalog for short-read, long-read, and hybrid cancer genomics and tumor-specific antigen (TSA) workflows feeding tsamerge",
     "url": "https://github.com/pirl-unc/tsarun",
@@ -186,16 +206,6 @@
     "url": "https://github.com/pirl-unc/Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
     "language": "Jupyter Notebook",
     "stars": 2,
-    "pushed_at": "2026-12-23",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "tsamerge",
-    "description": "Merge, deduplicate, QC-flag, WT-annotate, and export tumor-specific antigen (TSA) predictions across pipelines",
-    "url": "https://github.com/pirl-unc/tsamerge",
-    "language": "Python",
-    "stars": 0,
     "pushed_at": "2026-12-23",
     "topics": []
   },
@@ -345,16 +355,6 @@
       "living-review",
       "wip"
     ]
-  },
-  {
-    "org": "openvax",
-    "name": "datacache",
-    "description": "Helpers for transparently downloading datasets",
-    "url": "https://github.com/openvax/datacache",
-    "language": "Python",
-    "stars": 6,
-    "pushed_at": "2026-12-15",
-    "topics": []
   },
   {
     "org": "openvax",
