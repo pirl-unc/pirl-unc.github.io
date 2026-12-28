@@ -1,11 +1,41 @@
 [
   {
     "org": "pirl-unc",
+    "name": "mhcseqs",
+    "description": "MHC sequences",
+    "url": "https://github.com/pirl-unc/mhcseqs",
+    "language": "Python",
+    "stars": 2,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "tcrsift",
+    "description": "",
+    "url": "https://github.com/pirl-unc/tcrsift",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "presto",
     "description": "All of T-cell:pMHC prediction in one model",
     "url": "https://github.com/pirl-unc/presto",
     "language": "Python",
     "stars": 1,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "tsarina",
+    "description": "Tumor Specific Antigen discovery: personalized cancer immunotherapy targets from curated shared antigen data",
+    "url": "https://github.com/pirl-unc/tsarina",
+    "language": "Python",
+    "stars": 4,
     "pushed_at": "2026-12-28",
     "topics": []
   },
@@ -31,9 +61,39 @@
   },
   {
     "org": "pirl-unc",
+    "name": "oncoref",
+    "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
+    "url": "https://github.com/pirl-unc/oncoref",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "pirl-unc.github.io",
+    "description": "pirl.unc.edu",
+    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "tsamerge",
     "description": "Merge, deduplicate, QC-flag, WT-annotate, and export tumor-specific antigen (TSA) predictions across pipelines",
     "url": "https://github.com/pirl-unc/tsamerge",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-28",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "tsarun",
+    "description": "Meta-orchestrator and upstream pipeline catalog for short-read, long-read, and hybrid cancer genomics and tumor-specific antigen (TSA) workflows feeding tsamerge",
+    "url": "https://github.com/pirl-unc/tsarun",
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-12-28",
@@ -130,26 +190,6 @@
     "topics": []
   },
   {
-    "org": "pirl-unc",
-    "name": "mhcseqs",
-    "description": "MHC sequences",
-    "url": "https://github.com/pirl-unc/mhcseqs",
-    "language": "Python",
-    "stars": 2,
-    "pushed_at": "2026-12-27",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "pirl-unc.github.io",
-    "description": "pirl.unc.edu",
-    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-27",
-    "topics": []
-  },
-  {
     "org": "openvax",
     "name": "serializable",
     "description": "Base class with serialization methods for user-defined Python objects",
@@ -171,31 +211,11 @@
   },
   {
     "org": "pirl-unc",
-    "name": "oncoref",
-    "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
-    "url": "https://github.com/pirl-unc/oncoref",
-    "language": "Python",
-    "stars": 3,
-    "pushed_at": "2026-12-25",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
     "name": "mhcgnomes",
     "description": "Parsing MHC nomenclature in the wild",
     "url": "https://github.com/pirl-unc/mhcgnomes",
     "language": "Python",
     "stars": 21,
-    "pushed_at": "2026-12-24",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "tsarun",
-    "description": "Meta-orchestrator and upstream pipeline catalog for short-read, long-read, and hybrid cancer genomics and tumor-specific antigen (TSA) workflows feeding tsamerge",
-    "url": "https://github.com/pirl-unc/tsarun",
-    "language": "Python",
-    "stars": 0,
     "pushed_at": "2026-12-24",
     "topics": []
   },
@@ -217,16 +237,6 @@
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-12-23",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "tcrsift",
-    "description": "",
-    "url": "https://github.com/pirl-unc/tcrsift",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-22",
     "topics": []
   },
   {
@@ -277,16 +287,6 @@
     "language": "HTML",
     "stars": 0,
     "pushed_at": "2026-12-19",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "tsarina",
-    "description": "Tumor Specific Antigen discovery: personalized cancer immunotherapy targets from curated shared antigen data",
-    "url": "https://github.com/pirl-unc/tsarina",
-    "language": "Python",
-    "stars": 4,
-    "pushed_at": "2026-12-18",
     "topics": []
   },
   {
