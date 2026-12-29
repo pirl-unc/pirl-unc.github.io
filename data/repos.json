@@ -21,6 +21,46 @@
   },
   {
     "org": "pirl-unc",
+    "name": "golfy",
+    "description": "Heuristic solver for pooled peptide experiment design",
+    "url": "https://github.com/pirl-unc/golfy",
+    "language": "Jupyter Notebook",
+    "stars": 0,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "python-project-template",
+    "description": "Template of a basic Python project",
+    "url": "https://github.com/pirl-unc/python-project-template",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "presto",
+    "description": "All of T-cell:pMHC prediction in one model",
+    "url": "https://github.com/pirl-unc/presto",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "tsarina",
+    "description": "Tumor Specific Antigen discovery: personalized cancer immunotherapy targets from curated shared antigen data",
+    "url": "https://github.com/pirl-unc/tsarina",
+    "language": "Python",
+    "stars": 4,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "hitlist",
     "description": "Curated, harmonized, ML-training-ready dataset spanning antigen processing, MHC binding and stability, immunopeptidomics, paired perturbations, and T-cell/NK/TCR recognition",
     "url": "https://github.com/pirl-unc/hitlist",
@@ -41,11 +81,51 @@
   },
   {
     "org": "pirl-unc",
+    "name": "pirl-unc.github.io",
+    "description": "pirl.unc.edu",
+    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "meta-agent",
+    "description": "Agent for designing and supervising agent architecture",
+    "url": "https://github.com/pirl-unc/meta-agent",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "tsamerge",
     "description": "Merge, deduplicate, QC-flag, WT-annotate, and export tumor-specific antigen (TSA) predictions across pipelines",
     "url": "https://github.com/pirl-unc/tsamerge",
     "language": "Python",
     "stars": 0,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "tsarun",
+    "description": "Meta-orchestrator and upstream pipeline catalog for short-read, long-read, and hybrid cancer genomics and tumor-specific antigen (TSA) workflows feeding tsamerge",
+    "url": "https://github.com/pirl-unc/tsarun",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "pyensembl",
+    "description": "Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl ",
+    "url": "https://github.com/openvax/pyensembl",
+    "language": "Python",
+    "stars": 411,
     "pushed_at": "2026-12-29",
     "topics": []
   },
@@ -91,6 +171,36 @@
   },
   {
     "org": "openvax",
+    "name": "mhcflurry",
+    "description": "Peptide-MHC I binding affinity prediction",
+    "url": "https://github.com/openvax/mhcflurry",
+    "language": "Python",
+    "stars": 284,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "varlens",
+    "description": "commandline manipulation of genomic variants and NGS reads",
+    "url": "https://github.com/openvax/varlens",
+    "language": "Python",
+    "stars": 21,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "gtfparse",
+    "description": "Parsing tools for GTF (gene transfer format) files",
+    "url": "https://github.com/openvax/gtfparse",
+    "language": "Python",
+    "stars": 130,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "openvax",
     "name": "isovar",
     "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
     "url": "https://github.com/openvax/isovar",
@@ -121,6 +231,36 @@
   },
   {
     "org": "openvax",
+    "name": "openvax.github.io",
+    "description": "openvax.github.io",
+    "url": "https://github.com/openvax/openvax.github.io",
+    "language": "HTML",
+    "stars": 0,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "openvax",
+    "description": "Modern OpenVax end-to-end neoantigen input pipeline (minibwa, SVs, germline, chimeric RNA, fusions, MHC LOH/ASE, piscem/oarfish) feeding Vaxrank via runplz or local CPU.",
+    "url": "https://github.com/openvax/openvax",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "orfdata",
+    "description": "Reference open reading frames and experimental translation evidence on PyEnsembl transcripts",
+    "url": "https://github.com/openvax/orfdata",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2026-12-29",
+    "topics": []
+  },
+  {
+    "org": "openvax",
     "name": "magnetar",
     "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
     "url": "https://github.com/openvax/magnetar",
@@ -141,26 +281,6 @@
   },
   {
     "org": "pirl-unc",
-    "name": "presto",
-    "description": "All of T-cell:pMHC prediction in one model",
-    "url": "https://github.com/pirl-unc/presto",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2026-12-28",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "tsarina",
-    "description": "Tumor Specific Antigen discovery: personalized cancer immunotherapy targets from curated shared antigen data",
-    "url": "https://github.com/pirl-unc/tsarina",
-    "language": "Python",
-    "stars": 4,
-    "pushed_at": "2026-12-28",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
     "name": "oncoref",
     "description": "Curated cancer reference data: ontology, TMB, incidence/mortality, and expression. Bottom-of-stack for the openvax/PIRL libraries.",
     "url": "https://github.com/pirl-unc/oncoref",
@@ -171,71 +291,11 @@
   },
   {
     "org": "pirl-unc",
-    "name": "pirl-unc.github.io",
-    "description": "pirl.unc.edu",
-    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
-    "language": "",
-    "stars": 0,
-    "pushed_at": "2026-12-28",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "tsarun",
-    "description": "Meta-orchestrator and upstream pipeline catalog for short-read, long-read, and hybrid cancer genomics and tumor-specific antigen (TSA) workflows feeding tsamerge",
-    "url": "https://github.com/pirl-unc/tsarun",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-28",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "pyensembl",
-    "description": "Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl ",
-    "url": "https://github.com/openvax/pyensembl",
-    "language": "Python",
-    "stars": 411,
-    "pushed_at": "2026-12-28",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "orfdata",
-    "description": "Reference open reading frames and experimental translation evidence on PyEnsembl transcripts",
-    "url": "https://github.com/openvax/orfdata",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2026-12-28",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "gtfparse",
-    "description": "Parsing tools for GTF (gene transfer format) files",
-    "url": "https://github.com/openvax/gtfparse",
-    "language": "Python",
-    "stars": 130,
-    "pushed_at": "2026-12-26",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
     "name": "Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
     "description": "Code and data for \"Landscape and Selection of Vaccine Epitopes in SARS-CoV-2\"",
     "url": "https://github.com/pirl-unc/Landscape-and-Selection-of-Vaccine-Epitopes-in-SARS-CoV-2",
     "language": "Jupyter Notebook",
     "stars": 2,
-    "pushed_at": "2026-12-23",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "openvax",
-    "description": "Modern OpenVax end-to-end neoantigen input pipeline (minibwa, SVs, germline, chimeric RNA, fusions, MHC LOH/ASE, piscem/oarfish) feeding Vaxrank via runplz or local CPU.",
-    "url": "https://github.com/openvax/openvax",
-    "language": "Python",
-    "stars": 0,
     "pushed_at": "2026-12-23",
     "topics": []
   },
@@ -261,31 +321,11 @@
   },
   {
     "org": "pirl-unc",
-    "name": "meta-agent",
-    "description": "Agent for designing and supervising agent architecture",
-    "url": "https://github.com/pirl-unc/meta-agent",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-21",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
     "name": "pirlygenes",
     "description": "Gene sets used for cancer immunotherapy expression analysis",
     "url": "https://github.com/pirl-unc/pirlygenes",
     "language": "Python",
     "stars": 1,
-    "pushed_at": "2026-12-19",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "openvax.github.io",
-    "description": "openvax.github.io",
-    "url": "https://github.com/openvax/openvax.github.io",
-    "language": "HTML",
-    "stars": 0,
     "pushed_at": "2026-12-19",
     "topics": []
   },
@@ -296,16 +336,6 @@
     "url": "https://github.com/pirl-unc/trufflepig",
     "language": "Python",
     "stars": 0,
-    "pushed_at": "2026-12-18",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "mhcflurry",
-    "description": "Peptide-MHC I binding affinity prediction",
-    "url": "https://github.com/openvax/mhcflurry",
-    "language": "Python",
-    "stars": 284,
     "pushed_at": "2026-12-18",
     "topics": []
   },
@@ -398,16 +428,6 @@
   },
   {
     "org": "openvax",
-    "name": "varlens",
-    "description": "commandline manipulation of genomic variants and NGS reads",
-    "url": "https://github.com/openvax/varlens",
-    "language": "Python",
-    "stars": 21,
-    "pushed_at": "2026-12-10",
-    "topics": []
-  },
-  {
-    "org": "openvax",
     "name": "typechecks",
     "description": "Type checking helpers for Python",
     "url": "https://github.com/openvax/typechecks",
@@ -438,32 +458,12 @@
   },
   {
     "org": "pirl-unc",
-    "name": "golfy",
-    "description": "Heuristic solver for pooled peptide experiment design",
-    "url": "https://github.com/pirl-unc/golfy",
-    "language": "Jupyter Notebook",
-    "stars": 0,
-    "pushed_at": "2026-12-06",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
     "name": "variform",
     "description": "Variant isoform detection for large mutations in long-read RNA sequencing",
     "url": "https://github.com/pirl-unc/variform",
     "language": "Python",
     "stars": 1,
     "pushed_at": "2026-12-06",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "python-project-template",
-    "description": "Template of a basic Python project",
-    "url": "https://github.com/pirl-unc/python-project-template",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2026-12-04",
     "topics": []
   },
   {
