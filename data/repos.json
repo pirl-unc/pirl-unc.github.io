@@ -11,9 +11,39 @@
   },
   {
     "org": "pirl-unc",
+    "name": "runplz",
+    "description": "Tiny Modal-shaped job harness",
+    "url": "https://github.com/pirl-unc/runplz",
+    "language": "Python",
+    "stars": 3,
+    "pushed_at": "2026-12-30",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "pirl-unc.github.io",
+    "description": "pirl.unc.edu",
+    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-30",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "tsamerge",
     "description": "Merge, deduplicate, QC-flag, WT-annotate, and export tumor-specific antigen (TSA) predictions across pipelines",
     "url": "https://github.com/pirl-unc/tsamerge",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-30",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "ponder",
+    "description": "Two-stage tumor genome & immune-competence profiler (CN/LOH, SV-CN reconciliation, Parakeet CAVI clonality, and allele-specific HLA/APM status)",
+    "url": "https://github.com/pirl-unc/ponder",
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-12-30",
@@ -90,6 +120,16 @@
     "topics": []
   },
   {
+    "org": "openvax",
+    "name": "pepsynth",
+    "description": "Curated, harmonized, ML-training-ready datasets for solid-phase peptide synthesis (SPPS), aggregation, solubility, chemical stability, and clinical SLP manufacturing",
+    "url": "https://github.com/openvax/pepsynth",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-30",
+    "topics": []
+  },
+  {
     "org": "pirl-unc",
     "name": "mhcgnomes",
     "description": "Parsing MHC nomenclature in the wild",
@@ -146,26 +186,6 @@
     "url": "https://github.com/pirl-unc/tsarina",
     "language": "Python",
     "stars": 4,
-    "pushed_at": "2026-12-29",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "runplz",
-    "description": "Tiny Modal-shaped job harness",
-    "url": "https://github.com/pirl-unc/runplz",
-    "language": "Python",
-    "stars": 3,
-    "pushed_at": "2026-12-29",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "pirl-unc.github.io",
-    "description": "pirl.unc.edu",
-    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
-    "language": "Python",
-    "stars": 0,
     "pushed_at": "2026-12-29",
     "topics": []
   },
