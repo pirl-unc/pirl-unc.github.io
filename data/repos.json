@@ -6,7 +6,7 @@
     "url": "https://github.com/pirl-unc/hitlist",
     "language": "Python",
     "stars": 3,
-    "pushed_at": "2026-12-30",
+    "pushed_at": "2026-12-31",
     "topics": []
   },
   {
@@ -16,7 +16,67 @@
     "url": "https://github.com/pirl-unc/runplz",
     "language": "Python",
     "stars": 3,
-    "pushed_at": "2026-12-30",
+    "pushed_at": "2026-12-31",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "flyby",
+    "description": "Two-stage tumor genome & immune-competence profiler (CN/LOH, SV-CN reconciliation, Parakeet CAVI clonality, and allele-specific HLA/APM status)",
+    "url": "https://github.com/pirl-unc/flyby",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-31",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "mhctools",
+    "description": "Python interface to running command-line and web-based MHC binding predictors",
+    "url": "https://github.com/openvax/mhctools",
+    "language": "Python",
+    "stars": 113,
+    "pushed_at": "2026-12-31",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "topiary",
+    "description": "Predict mutated T-cell epitopes from sequencing data",
+    "url": "https://github.com/openvax/topiary",
+    "language": "Python",
+    "stars": 32,
+    "pushed_at": "2026-12-31",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "isovar",
+    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
+    "url": "https://github.com/openvax/isovar",
+    "language": "Python",
+    "stars": 27,
+    "pushed_at": "2026-12-31",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "vaxrank",
+    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
+    "url": "https://github.com/openvax/vaxrank",
+    "language": "Python",
+    "stars": 70,
+    "pushed_at": "2026-12-31",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "magnetar",
+    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
+    "url": "https://github.com/openvax/magnetar",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2026-12-31",
     "topics": []
   },
   {
@@ -40,22 +100,22 @@
     "topics": []
   },
   {
-    "org": "pirl-unc",
-    "name": "ponder",
-    "description": "Two-stage tumor genome & immune-competence profiler (CN/LOH, SV-CN reconciliation, Parakeet CAVI clonality, and allele-specific HLA/APM status)",
-    "url": "https://github.com/pirl-unc/ponder",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-30",
-    "topics": []
-  },
-  {
     "org": "openvax",
     "name": "pyensembl",
     "description": "Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl ",
     "url": "https://github.com/openvax/pyensembl",
     "language": "Python",
     "stars": 411,
+    "pushed_at": "2026-12-30",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "datacache",
+    "description": "Helpers for transparently downloading datasets",
+    "url": "https://github.com/openvax/datacache",
+    "language": "Python",
+    "stars": 6,
     "pushed_at": "2026-12-30",
     "topics": []
   },
@@ -71,49 +131,49 @@
   },
   {
     "org": "openvax",
-    "name": "mhctools",
-    "description": "Python interface to running command-line and web-based MHC binding predictors",
-    "url": "https://github.com/openvax/mhctools",
+    "name": "gtfparse",
+    "description": "Parsing tools for GTF (gene transfer format) files",
+    "url": "https://github.com/openvax/gtfparse",
     "language": "Python",
-    "stars": 113,
+    "stars": 130,
     "pushed_at": "2026-12-30",
     "topics": []
   },
   {
     "org": "openvax",
-    "name": "topiary",
-    "description": "Predict mutated T-cell epitopes from sequencing data",
-    "url": "https://github.com/openvax/topiary",
+    "name": "serializable",
+    "description": "Base class with serialization methods for user-defined Python objects",
+    "url": "https://github.com/openvax/serializable",
     "language": "Python",
-    "stars": 32,
+    "stars": 0,
     "pushed_at": "2026-12-30",
     "topics": []
   },
   {
     "org": "openvax",
-    "name": "isovar",
-    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
-    "url": "https://github.com/openvax/isovar",
-    "language": "Python",
-    "stars": 27,
+    "name": "openvax.github.io",
+    "description": "openvax.github.io",
+    "url": "https://github.com/openvax/openvax.github.io",
+    "language": "HTML",
+    "stars": 0,
     "pushed_at": "2026-12-30",
     "topics": []
   },
   {
     "org": "openvax",
-    "name": "vaxrank",
-    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
-    "url": "https://github.com/openvax/vaxrank",
+    "name": "openvax-project-template",
+    "description": "Template for a new OpenVax Python project",
+    "url": "https://github.com/openvax/openvax-project-template",
     "language": "Python",
-    "stars": 70,
+    "stars": 0,
     "pushed_at": "2026-12-30",
     "topics": []
   },
   {
     "org": "openvax",
-    "name": "magnetar",
-    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
-    "url": "https://github.com/openvax/magnetar",
+    "name": "openvax",
+    "description": "Modern OpenVax end-to-end neoantigen input pipeline (minibwa, SVs, germline, chimeric RNA, fusions, MHC LOH/ASE, piscem/oarfish) feeding Vaxrank via runplz or local CPU.",
+    "url": "https://github.com/openvax/openvax",
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-12-30",
@@ -211,16 +271,6 @@
   },
   {
     "org": "openvax",
-    "name": "datacache",
-    "description": "Helpers for transparently downloading datasets",
-    "url": "https://github.com/openvax/datacache",
-    "language": "Python",
-    "stars": 6,
-    "pushed_at": "2026-12-29",
-    "topics": []
-  },
-  {
-    "org": "openvax",
     "name": "mhcflurry",
     "description": "Peptide-MHC I binding affinity prediction",
     "url": "https://github.com/openvax/mhcflurry",
@@ -236,46 +286,6 @@
     "url": "https://github.com/openvax/varlens",
     "language": "Python",
     "stars": 21,
-    "pushed_at": "2026-12-29",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "gtfparse",
-    "description": "Parsing tools for GTF (gene transfer format) files",
-    "url": "https://github.com/openvax/gtfparse",
-    "language": "Python",
-    "stars": 130,
-    "pushed_at": "2026-12-29",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "serializable",
-    "description": "Base class with serialization methods for user-defined Python objects",
-    "url": "https://github.com/openvax/serializable",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-29",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "openvax.github.io",
-    "description": "openvax.github.io",
-    "url": "https://github.com/openvax/openvax.github.io",
-    "language": "HTML",
-    "stars": 0,
-    "pushed_at": "2026-12-29",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "openvax",
-    "description": "Modern OpenVax end-to-end neoantigen input pipeline (minibwa, SVs, germline, chimeric RNA, fusions, MHC LOH/ASE, piscem/oarfish) feeding Vaxrank via runplz or local CPU.",
-    "url": "https://github.com/openvax/openvax",
-    "language": "Python",
-    "stars": 0,
     "pushed_at": "2026-12-29",
     "topics": []
   },
@@ -357,16 +367,6 @@
     "language": "Python",
     "stars": 0,
     "pushed_at": "2026-12-18",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "openvax-project-template",
-    "description": "Template for a new OpenVax Python project",
-    "url": "https://github.com/openvax/openvax-project-template",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-17",
     "topics": []
   },
   {
@@ -547,7 +547,7 @@
     "description": "Gene lists related to cancer immunotherapy",
     "url": "https://github.com/openvax/gene-lists",
     "language": "Jupyter Notebook",
-    "stars": 15,
+    "stars": 14,
     "pushed_at": "2026-11-16",
     "topics": []
   },
