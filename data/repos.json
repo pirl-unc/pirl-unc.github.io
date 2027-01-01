@@ -1,12 +1,22 @@
 [
   {
     "org": "pirl-unc",
+    "name": "presto",
+    "description": "All of T-cell:pMHC prediction in one model",
+    "url": "https://github.com/pirl-unc/presto",
+    "language": "Python",
+    "stars": 1,
+    "pushed_at": "2027-01-01",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "hitlist",
     "description": "Curated, harmonized, ML-training-ready dataset spanning antigen processing, MHC binding and stability, immunopeptidomics, paired perturbations, and T-cell/NK/TCR recognition",
     "url": "https://github.com/pirl-unc/hitlist",
     "language": "Python",
     "stars": 3,
-    "pushed_at": "2026-12-31",
+    "pushed_at": "2027-01-01",
     "topics": []
   },
   {
@@ -16,7 +26,7 @@
     "url": "https://github.com/pirl-unc/runplz",
     "language": "Python",
     "stars": 3,
-    "pushed_at": "2026-12-31",
+    "pushed_at": "2027-01-01",
     "topics": []
   },
   {
@@ -26,7 +36,107 @@
     "url": "https://github.com/pirl-unc/oncoref",
     "language": "Python",
     "stars": 3,
-    "pushed_at": "2026-12-31",
+    "pushed_at": "2027-01-01",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "flyby",
+    "description": "Two-stage tumor genome & immune-competence profiler (CN/LOH, SV-CN reconciliation, Parakeet CAVI clonality, and allele-specific HLA/APM status)",
+    "url": "https://github.com/pirl-unc/flyby",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2027-01-01",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "pyensembl",
+    "description": "Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl ",
+    "url": "https://github.com/openvax/pyensembl",
+    "language": "Python",
+    "stars": 411,
+    "pushed_at": "2027-01-01",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "varcode",
+    "description": "Library for manipulating genomic variants and predicting their effects",
+    "url": "https://github.com/openvax/varcode",
+    "language": "Python",
+    "stars": 88,
+    "pushed_at": "2027-01-01",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "mhctools",
+    "description": "Python interface to running command-line and web-based MHC binding predictors",
+    "url": "https://github.com/openvax/mhctools",
+    "language": "Python",
+    "stars": 113,
+    "pushed_at": "2027-01-01",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "topiary",
+    "description": "Predict mutated T-cell epitopes from sequencing data",
+    "url": "https://github.com/openvax/topiary",
+    "language": "Python",
+    "stars": 32,
+    "pushed_at": "2027-01-01",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "mhcflurry",
+    "description": "Peptide-MHC I binding affinity prediction",
+    "url": "https://github.com/openvax/mhcflurry",
+    "language": "Python",
+    "stars": 285,
+    "pushed_at": "2027-01-01",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "gtfparse",
+    "description": "Parsing tools for GTF (gene transfer format) files",
+    "url": "https://github.com/openvax/gtfparse",
+    "language": "Python",
+    "stars": 130,
+    "pushed_at": "2027-01-01",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "isovar",
+    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
+    "url": "https://github.com/openvax/isovar",
+    "language": "Python",
+    "stars": 27,
+    "pushed_at": "2027-01-01",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "vaxrank",
+    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
+    "url": "https://github.com/openvax/vaxrank",
+    "language": "Python",
+    "stars": 70,
+    "pushed_at": "2027-01-01",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "magnetar",
+    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
+    "url": "https://github.com/openvax/magnetar",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2027-01-01",
     "topics": []
   },
   {
@@ -50,86 +160,6 @@
     "topics": []
   },
   {
-    "org": "pirl-unc",
-    "name": "flyby",
-    "description": "Two-stage tumor genome & immune-competence profiler (CN/LOH, SV-CN reconciliation, Parakeet CAVI clonality, and allele-specific HLA/APM status)",
-    "url": "https://github.com/pirl-unc/flyby",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-31",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "varcode",
-    "description": "Library for manipulating genomic variants and predicting their effects",
-    "url": "https://github.com/openvax/varcode",
-    "language": "Python",
-    "stars": 88,
-    "pushed_at": "2026-12-31",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "mhctools",
-    "description": "Python interface to running command-line and web-based MHC binding predictors",
-    "url": "https://github.com/openvax/mhctools",
-    "language": "Python",
-    "stars": 113,
-    "pushed_at": "2026-12-31",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "topiary",
-    "description": "Predict mutated T-cell epitopes from sequencing data",
-    "url": "https://github.com/openvax/topiary",
-    "language": "Python",
-    "stars": 32,
-    "pushed_at": "2026-12-31",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "mhcflurry",
-    "description": "Peptide-MHC I binding affinity prediction",
-    "url": "https://github.com/openvax/mhcflurry",
-    "language": "Python",
-    "stars": 285,
-    "pushed_at": "2026-12-31",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "gtfparse",
-    "description": "Parsing tools for GTF (gene transfer format) files",
-    "url": "https://github.com/openvax/gtfparse",
-    "language": "Python",
-    "stars": 130,
-    "pushed_at": "2026-12-31",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "isovar",
-    "description": "Assembly of RNA reads to determine the effect of a cancer mutation on protein sequence",
-    "url": "https://github.com/openvax/isovar",
-    "language": "Python",
-    "stars": 27,
-    "pushed_at": "2026-12-31",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "vaxrank",
-    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
-    "url": "https://github.com/openvax/vaxrank",
-    "language": "Python",
-    "stars": 70,
-    "pushed_at": "2026-12-31",
-    "topics": []
-  },
-  {
     "org": "openvax",
     "name": "orfdata",
     "description": "Reference open reading frames and experimental translation evidence on PyEnsembl transcripts",
@@ -137,26 +167,6 @@
     "language": "Python",
     "stars": 1,
     "pushed_at": "2026-12-31",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "magnetar",
-    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
-    "url": "https://github.com/openvax/magnetar",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-31",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "pyensembl",
-    "description": "Python interface to access reference genome features (such as genes, transcripts, and exons) from Ensembl ",
-    "url": "https://github.com/openvax/pyensembl",
-    "language": "Python",
-    "stars": 411,
-    "pushed_at": "2026-12-30",
     "topics": []
   },
   {
@@ -254,16 +264,6 @@
     "name": "python-project-template",
     "description": "Template of a basic Python project",
     "url": "https://github.com/pirl-unc/python-project-template",
-    "language": "Python",
-    "stars": 1,
-    "pushed_at": "2026-12-29",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "presto",
-    "description": "All of T-cell:pMHC prediction in one model",
-    "url": "https://github.com/pirl-unc/presto",
     "language": "Python",
     "stars": 1,
     "pushed_at": "2026-12-29",
