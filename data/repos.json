@@ -11,6 +11,16 @@
   },
   {
     "org": "pirl-unc",
+    "name": "tsarina",
+    "description": "Tumor Specific Antigen discovery: personalized cancer immunotherapy targets from curated shared antigen data",
+    "url": "https://github.com/pirl-unc/tsarina",
+    "language": "Python",
+    "stars": 4,
+    "pushed_at": "2027-01-01",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
     "name": "hitlist",
     "description": "Curated, harmonized, ML-training-ready dataset spanning antigen processing, MHC binding and stability, immunopeptidomics, paired perturbations, and T-cell/NK/TCR recognition",
     "url": "https://github.com/pirl-unc/hitlist",
@@ -36,6 +46,16 @@
     "url": "https://github.com/pirl-unc/oncoref",
     "language": "Python",
     "stars": 3,
+    "pushed_at": "2027-01-01",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "pirl-unc.github.io",
+    "description": "pirl.unc.edu",
+    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
+    "language": "Python",
+    "stars": 0,
     "pushed_at": "2027-01-01",
     "topics": []
   },
@@ -137,16 +157,6 @@
     "language": "Python",
     "stars": 0,
     "pushed_at": "2027-01-01",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "pirl-unc.github.io",
-    "description": "pirl.unc.edu",
-    "url": "https://github.com/pirl-unc/pirl-unc.github.io",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2026-12-31",
     "topics": []
   },
   {
@@ -266,16 +276,6 @@
     "url": "https://github.com/pirl-unc/python-project-template",
     "language": "Python",
     "stars": 1,
-    "pushed_at": "2026-12-29",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "tsarina",
-    "description": "Tumor Specific Antigen discovery: personalized cancer immunotherapy targets from curated shared antigen data",
-    "url": "https://github.com/pirl-unc/tsarina",
-    "language": "Python",
-    "stars": 4,
     "pushed_at": "2026-12-29",
     "topics": []
   },
