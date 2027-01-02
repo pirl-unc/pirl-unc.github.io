@@ -6,17 +6,7 @@
     "url": "https://github.com/pirl-unc/presto",
     "language": "Python",
     "stars": 1,
-    "pushed_at": "2027-01-01",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "tsarina",
-    "description": "Tumor Specific Antigen discovery: personalized cancer immunotherapy targets from curated shared antigen data",
-    "url": "https://github.com/pirl-unc/tsarina",
-    "language": "Python",
-    "stars": 4,
-    "pushed_at": "2027-01-01",
+    "pushed_at": "2027-01-02",
     "topics": []
   },
   {
@@ -26,6 +16,46 @@
     "url": "https://github.com/pirl-unc/hitlist",
     "language": "Python",
     "stars": 3,
+    "pushed_at": "2027-01-02",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "flyby",
+    "description": "Two-stage tumor genome & immune-competence profiler (CN/LOH, SV-CN reconciliation, Parakeet CAVI clonality, and allele-specific HLA/APM status)",
+    "url": "https://github.com/pirl-unc/flyby",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2027-01-02",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "vaxrank",
+    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
+    "url": "https://github.com/openvax/vaxrank",
+    "language": "Python",
+    "stars": 70,
+    "pushed_at": "2027-01-02",
+    "topics": []
+  },
+  {
+    "org": "openvax",
+    "name": "magnetar",
+    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
+    "url": "https://github.com/openvax/magnetar",
+    "language": "Python",
+    "stars": 0,
+    "pushed_at": "2027-01-02",
+    "topics": []
+  },
+  {
+    "org": "pirl-unc",
+    "name": "tsarina",
+    "description": "Tumor Specific Antigen discovery: personalized cancer immunotherapy targets from curated shared antigen data",
+    "url": "https://github.com/pirl-unc/tsarina",
+    "language": "Python",
+    "stars": 4,
     "pushed_at": "2027-01-01",
     "topics": []
   },
@@ -54,16 +84,6 @@
     "name": "pirl-unc.github.io",
     "description": "pirl.unc.edu",
     "url": "https://github.com/pirl-unc/pirl-unc.github.io",
-    "language": "Python",
-    "stars": 0,
-    "pushed_at": "2027-01-01",
-    "topics": []
-  },
-  {
-    "org": "pirl-unc",
-    "name": "flyby",
-    "description": "Two-stage tumor genome & immune-competence profiler (CN/LOH, SV-CN reconciliation, Parakeet CAVI clonality, and allele-specific HLA/APM status)",
-    "url": "https://github.com/pirl-unc/flyby",
     "language": "Python",
     "stars": 0,
     "pushed_at": "2027-01-01",
@@ -136,26 +156,6 @@
     "url": "https://github.com/openvax/isovar",
     "language": "Python",
     "stars": 27,
-    "pushed_at": "2027-01-01",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "vaxrank",
-    "description": "Ranked vaccine peptides for personalized cancer immunotherapy",
-    "url": "https://github.com/openvax/vaxrank",
-    "language": "Python",
-    "stars": 70,
-    "pushed_at": "2027-01-01",
-    "topics": []
-  },
-  {
-    "org": "openvax",
-    "name": "magnetar",
-    "description": "Heavyweight multi-modality cancer NGS pipeline (Illumina WES/WGS, ONT, PacBio HiFi, bulk & scRNA) with a simple Python DSL running on runplz",
-    "url": "https://github.com/openvax/magnetar",
-    "language": "Python",
-    "stars": 0,
     "pushed_at": "2027-01-01",
     "topics": []
   },
